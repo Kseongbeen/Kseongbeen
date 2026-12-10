@@ -1,27 +1,28 @@
-### 김성빈입니다.
+### Hi, I'm Seongbeen Kim
 
-중앙대학교 MINT LAB 학부연구생입니다. 
-이미지·영상·텍스트·오디오를 함께 이해하는 **멀티모달 AI** 대학원 진학을 목표로 하고 있습니다.
+Undergraduate researcher at **MINT LAB, Chung-Ang University**.
+I work on multimodal AI: models that understand images, video, text and audio together.
 
-**관심 분야**
-- 멀티모달 AI
-- 비디오 이해·생성 (생성 영상 속 글자 일관성 평가)
-- 오디오 (음악·음성)
+**Interests**
+- Multimodal AI
+- Video understanding and generation (temporal consistency of text in generated video)
+- Audio (music and speech)
 
-**대표 프로젝트**
-| 프로젝트 | 한 줄 소개 |
+**Featured projects**
+| Project | Summary |
 |---|---|
-| [AI 생성 영상 속 글자의 프레임 일관성 평가](https://github.com/Kseongbeen/portfolio/blob/main/projects/01_video-text-consistency.md) | 텍스트-투-비디오 영상 속 글자의 시간적 일관성을 정량 평가하는 연구 (팀 2인, 학술대회 참가 진행 중) |
-| [한눈](https://github.com/Kseongbeen/hannun) | YOLO로 나라별 현장 영상을 같은 기준으로 측정하는 다문화 팀플 도구 · 공모전 최우수상 (개인) |
-| [송AI지](https://github.com/Kseongbeen/portfolio/blob/main/projects/03_songaiji.md) | 공공데이터 분석으로 한우 농장 HACCP 기록 자동화 앱 기획 · 본선 진출 (팀 4인) |
+| [Text consistency in AI-generated video](https://github.com/Kseongbeen/portfolio/blob/main/projects/01_video-text-consistency.md) | Reference-free metrics (R_pix, R_peak) that measure frame-to-frame flicker of scene text in text-to-video output, tested on 703 videos. University research conference project (team of 2) |
+| [Hannun](https://github.com/Kseongbeen/hannun) | Team research tool that uses YOLO to measure on-site videos from different countries on the same scale. 1st prize, AI Eoullim Contest (solo) |
+| [NewSpectrum](https://github.com/Kseongbeen/newspectrum) | Analysis of ideological bias in Korean news media from survey microdata, plus a side-by-side viewpoint comparison service. Follow-up plan using PressReader print layouts won 1st place in the SMU Library DB Challenge |
+| [Song-AI-ji](https://github.com/Kseongbeen/portfolio/blob/main/projects/03_songaiji.md) | App concept that automates HACCP records for Korean beef farms, built on public data analysis. Finalist (team of 4) |
 
-전체 정리 → [portfolio](https://github.com/Kseongbeen/portfolio)
+More in my [portfolio](https://github.com/Kseongbeen/portfolio).
 
 **Tech**
-- 언어: Python · C · C++ · Java · SQL · R
-- 라이브러리: pandas · scikit-learn · OpenCV · Ultralytics YOLO · Hugging Face Transformers · Streamlit
-- 딥러닝: PyTorch (기초 수준)
-- 학습 중: CLIP
+- Languages: Python, C, C++, Java, SQL, R
+- Libraries: pandas, scikit-learn, OpenCV, Ultralytics YOLO, Hugging Face Transformers, Streamlit
+- Deep learning: PyTorch (basic)
+- Currently learning: CLIP
 
 **Contact**
 - 5174kim@kakao.com
