@@ -1,4 +1,4 @@
-### Hi, I'm Seongbeen Kim
+### Seongbeen Kim
 
 Undergraduate researcher at **MINT LAB, Chung-Ang University**.
 I work on multimodal AI: models that understand images, video, text and audio together.
@@ -20,9 +20,8 @@ More in my [portfolio](https://github.com/Kseongbeen/portfolio).
 
 **Tech**
 - Languages: Python, C, C++, Java, SQL, R
-- Libraries: pandas, scikit-learn, OpenCV, Ultralytics YOLO, Hugging Face Transformers, Streamlit
+- Libraries: pandas, scikit-learn, OpenCV
 - Deep learning: PyTorch (basic)
-- Currently learning: CLIP
 
 **Contact**
-- 5174kim@kakao.com
+- 5174kim@gmail.com
